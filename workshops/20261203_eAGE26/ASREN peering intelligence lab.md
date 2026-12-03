@@ -272,9 +272,9 @@ As the ASREN region spans more than one RIR service area. Select the appropriate
 Examples for RIPE-region Jordan ASNs:
 
 ```bash
-bgpq4 -h whois.ripe.net -Jl AS35656
-bgpq4 -h whois.ripe.net -Jl AS203931
-bgpq4 -h whois.ripe.net -Jl AS48832
+bgpq4 -h whois.ripe.net -Jl PEERv4-IN AS35656
+bgpq4 -h whois.ripe.net -Jl PEERv4-IN AS203931
+bgpq4 -h whois.ripe.net -Jl PEERv4-IN AS48832
 ```
 
 For an AFRINIC-region ASN, investigate the relevant AFRINIC IRR data and test the appropriate WHOIS source before relying on generated filters.
@@ -470,7 +470,7 @@ This creates a credible **peering opportunity to investigate**. It does not prov
 ## Example BGPQ4 Check
 
 ```bash
-bgpq4 -h whois.ripe.net -Jl AS35656
+bgpq4 -h whois.ripe.net -Jl PEERv4-IN AS35656
 ```
 
 For Google, investigate Google's published routing objects and peering guidance before building a production filter. Do not assume that querying a single ASN will represent every route Google might advertise at a particular exchange.
