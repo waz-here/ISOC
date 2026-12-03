@@ -265,7 +265,7 @@ Identify:
 
 ## Part 4 — Prefix Filtering with BGPQ4
 
-Unlike the original Bangladesh version of this lab, the ASREN region spans more than one RIR service area. Select the appropriate source for the ASN you are investigating.
+As the ASREN region spans more than one RIR service area. Select the appropriate source for the ASN you are investigating.
 
 Examples for RIPE-region Jordan ASNs:
 
