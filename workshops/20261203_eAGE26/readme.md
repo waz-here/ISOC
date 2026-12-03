@@ -84,6 +84,7 @@ The APNIC virtual lab provides an environment for practising technical IXP and p
 
 - [Internet Exchange Point Toolkit and Best Practices Guide](https://www.internetsociety.org/resources/doc/2014/ixptoolkitguide/)
 - [IXP Manager Tutorials](https://www.ixpmanager.org/support/tutorials)
+- [Wheel of Names](https://wheelofnames.com)
 
 The IXP Manager tutorials include material on setting up an IXP, managing members and connections, deploying route servers, Internet Routing Registry Database filtering and Resource Public Key Infrastructure validation.
 
