@@ -50,6 +50,8 @@ Your organisation wants to improve connectivity to research institutions, local 
 
 Your task is to investigate the evidence and recommend an interconnection strategy.
 
+![Data-driven peering decision framework](../20260506_bdNOG/images/data%20driven%20peering%20decision%20framework.png)
+
 ## Scenario Assignment
 
 Each group should be assigned one of the following scenarios. Where an ASN is not fixed, choose a real ASN from one of the ASREN countries listed above and record why you selected it.
