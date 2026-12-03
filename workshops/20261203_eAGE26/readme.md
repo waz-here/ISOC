@@ -56,7 +56,9 @@ Participants joining the hands-on exercises should have:
 |---|---|---|
 | **09:15–09:30** | [Registration](https://forms.internetsociety.org/alexandria-peering-roadshow-2026) and arrival  | — |
 | **09:30–09:35** | Welcome and opening remarks | Internet Society |
-| **09:35–10:40** | **Peering is a People Business**. The non-technical aspects of IXPs and where NRENs fit within the peering ecosystem | NAMEX |
+| **09:35–10:40** | **Peering is a People Business**. The non-technical aspects of IXPs and where NRENs fit within the peering ecosystem [NAMEX presentation 1](https://drive.google.com/file/d/1wylrl8G1Y-ckUL9Eq4WttX6aCnAM4vh5/view?usp=sharing)
+
+[NAMEX presentation 2](https://drive.google.com/file/d/1aihqs4P3TXfcby9TSwYS7VaJCwkAROoF/view?usp=sharing) | NAMEX |
 | **10:40–10:45** | Short break and transition | — |
 | **10:45–11:20** | **Setting Up Secure Peering Sessions**. A practical introduction | Team Cymru |
 | **11:20–12:30** | **Session 1: IXP and Peering Foundations**. IXP architecture, peering models, route servers and operational considerations [Download the Presentation](files/IXPRS_M1_Peering-and-Peering-Coordinators(PPT)_V01_ENLGISH.pdf) | Internet Society |
