@@ -54,7 +54,7 @@ Participants joining the hands-on exercises should have:
 
 | Time | Session | Organisation |
 |---|---|---|
-| **09:15–09:30** | Registration and arrival | — |
+| **09:15–09:30** | Registration and arrival [Registration](https://forms.internetsociety.org/alexandria-peering-roadshow-2026) | — |
 | **09:30–09:35** | Welcome and opening remarks | Internet Society |
 | **09:35–10:40** | **Peering is a People Business**. The non-technical aspects of IXPs and where NRENs fit within the peering ecosystem | NAMEX |
 | **10:40–10:45** | Short break and transition | — |
