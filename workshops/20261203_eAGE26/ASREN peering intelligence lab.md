@@ -1,4 +1,4 @@
-# Lab 2.5 — Peering Intelligence and Decision Making for ASREN Countries
+# Peering Intelligence and Decision Making for ASREN Countries
 
 ## Overview
 
