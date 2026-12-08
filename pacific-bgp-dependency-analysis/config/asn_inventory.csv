@@ -1,0 +1,53 @@
+asn,organisation,market,corporate_group,role,source_url,verification_date,status
+9002,RETN,United Kingdom,RETN,subject,https://stat.ripe.net/AS9002,,unverified
+1221,Telstra,Australia,Telstra,carrier,https://stat.ripe.net/AS1221,,unverified
+4637,Telstra Global,International,Telstra,carrier,https://stat.ripe.net/AS4637,,unverified
+4826,Vocus,Australia,Vocus,carrier,https://stat.ripe.net/AS4826,,unverified
+7474,Optus,Australia,Singtel,carrier,https://stat.ripe.net/AS7474,,unverified
+7492,Nexon Global Backbone,Australia,Nexon,carrier,https://stat.ripe.net/AS7492,,unverified
+137409,GSL Networks,Australia,GSL,carrier,https://stat.ripe.net/AS137409,,unverified
+132528,Digicel Australia,Australia,Telstra,regional,https://stat.ripe.net/AS132528,,unverified
+45355,Digicel Fiji,Fiji,Telstra,regional,https://stat.ripe.net/AS45355,,unverified
+38800,Digicel Samoa,Samoa,Telstra,island,https://stat.ripe.net/AS38800,,unverified
+38198,Digicel Tonga,Tonga,Telstra,island,https://stat.ripe.net/AS38198,,unverified
+132429,Digicel Vanuatu,Vanuatu,Telstra,island,https://stat.ripe.net/AS132429,,unverified
+140504,Digicel Nauru,Nauru,Telstra,island,https://stat.ripe.net/AS140504,,unverified
+58460,Digicel PNG,Papua New Guinea,Telstra,island,https://stat.ripe.net/AS58460,,unverified
+152655,Digicel PNG,Papua New Guinea,Telstra,island,https://stat.ripe.net/AS152655,,unverified
+38442,Vodafone Fiji,Fiji,ATH,regional,https://stat.ripe.net/AS38442,,unverified
+17993,Vodafone Samoa,Samoa,ATH,island,https://stat.ripe.net/AS17993,,unverified
+9249,Vodafone Vanuatu,Vanuatu,ATH,island,https://stat.ripe.net/AS9249,,unverified
+134783,Vodafone Kiribati,Kiribati,ATH,island,https://stat.ripe.net/AS134783,,unverified
+10131,Vodafone Cook Islands,Cook Islands,ATH,island,https://stat.ripe.net/AS10131,,unverified
+139898,Vodafone PNG / Digitec,Papua New Guinea,ATH,island,https://stat.ripe.net/AS139898,,unverified
+9241,FINTEL,Fiji,ATH,regional,https://stat.ripe.net/AS9241,,unverified
+45349,Telecom Fiji,Fiji,ATH,island,https://stat.ripe.net/AS45349,,unverified
+4638,Telecom Fiji,Fiji,ATH,island,https://stat.ripe.net/AS4638,,unverified
+17828,PNG DataCo,Papua New Guinea,PNG DataCo,regional,https://stat.ripe.net/AS17828,,unverified
+136587,PNG DataCo,Papua New Guinea,PNG DataCo,regional,https://stat.ripe.net/AS136587,,unverified
+23917,Tuvalu Telecommunications,Tuvalu,,island,https://stat.ripe.net/AS23917,,unverified
+38201,Tonga Communications,Tonga,,island,https://stat.ripe.net/AS38201,,unverified
+154100,BNL Tarawa,Kiribati,,island,https://stat.ripe.net/AS154100,,unverified
+38227,Computer Services Limited,Samoa,,island,https://stat.ripe.net/AS38227,,unverified
+55885,No. 1 Commercial Centre,Niue,,island,https://stat.ripe.net/AS55885,,unverified
+4648,Spark,New Zealand,,carrier,https://stat.ripe.net/AS4648,,unverified
+45177,Devoli,New Zealand,,carrier,https://stat.ripe.net/AS45177,,unverified
+9790,2degrees,New Zealand,,carrier,https://stat.ripe.net/AS9790,,unverified
+174,Cogent,United States,,carrier,https://stat.ripe.net/AS174,,unverified
+3356,Lumen / Level 3,United States,,carrier,https://stat.ripe.net/AS3356,,unverified
+2914,NTT Global IP Network,International,,carrier,https://stat.ripe.net/AS2914,,unverified
+6939,Hurricane Electric,United States,,carrier,https://stat.ripe.net/AS6939,,unverified
+3257,GTT,United States,,carrier,https://stat.ripe.net/AS3257,,unverified
+6461,Zayo,United States,,carrier,https://stat.ripe.net/AS6461,,unverified
+1299,Arelion,Sweden,,carrier,https://stat.ripe.net/AS1299,,unverified
+6762,Sparkle,Italy,,carrier,https://stat.ripe.net/AS6762,,unverified
+6453,Tata Communications,International,,carrier,https://stat.ripe.net/AS6453,,unverified
+7473,Singtel,Singapore,,carrier,https://stat.ripe.net/AS7473,,unverified
+3491,PCCW Global,Hong Kong,,carrier,https://stat.ripe.net/AS3491,,unverified
+9498,Bharti Airtel,India,,carrier,https://stat.ripe.net/AS9498,,unverified
+15412,FLAG Telecom,International,,carrier,https://stat.ripe.net/AS15412,,unverified
+15830,Equinix,International,,carrier,https://stat.ripe.net/AS15830,,unverified
+1273,Vodafone Global Backbone,International,,carrier,https://stat.ripe.net/AS1273,,unverified
+12684,SES,Luxembourg,,satellite,https://stat.ripe.net/AS12684,,unverified
+3605,Guam Cablevision,Guam,,carrier,https://stat.ripe.net/AS3605,,unverified
+55943,ONATI,French Polynesia,,carrier,https://stat.ripe.net/AS55943,,unverified
