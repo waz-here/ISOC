@@ -8,7 +8,7 @@
 - RIPE Atlas: https://atlas.ripe.net/
 - PeerCortex: https://peercortex.org/
 - APNIC: https://www.apnic.net/
-- RETN determination (user-supplied reference, not revalidated in this release): https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc
+- RETN determination: https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc
 - Telstra FCC affiliation: https://docs.fcc.gov/public/attachments/DA-22-872A1.pdf
 - Vocus FCC authorisation: https://docs.fcc.gov/public/attachments/DA-22-465A1.pdf
 - ATH FCC cable transfer: https://docs.fcc.gov/public/attachments/DOC-355202A1.pdf
