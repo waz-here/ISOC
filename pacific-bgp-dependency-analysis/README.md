@@ -4,6 +4,12 @@ Version 1.0.0 | 8 December 2026
 
 A reproducible toolkit for examining Pacific Internet routing dependencies and potential changes associated with RETN (AS9002). It collects public data, not traffic measurements or legal evidence.
 
+On 10 December 2026, the Internet Society published a [statement expressing concern about the international implications](https://www.internetsociety.org/news/statements/2026/restricting-retn-network-interconnections-abroad-threatens-the-open-globally-connected-internet/) of the US Bureau of Industry and Security determination restricting RETN's network interconnections. The determination provides an opportunity to investigate how regulatory decisions affecting international transit providers may influence Internet connectivity in geographically distant markets.
+
+This research examines potential dependencies between RETN, international transit providers and Pacific telecommunications operators. It considers routing, physical infrastructure, commercial relationships, corporate ownership and regulatory exposure. Public Border Gateway Protocol (BGP) observations will be used to assess changes in routing diversity and reachability before and after implementation of the determination.
+
+The objective is to better understand the resilience of Pacific Internet connectivity to international regulatory and geopolitical developments, including circumstances where domestic telecommunications infrastructure remains operational.
+
 ## Quick start (Ubuntu 24.04)
 
 ```bash
